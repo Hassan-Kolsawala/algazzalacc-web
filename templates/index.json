@@ -9,6 +9,62 @@
  */
 {
   "sections": {
+    "slideshow_LCR8td": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_hJEKf3": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Digital_air_compressor_on_a_desert_road.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        },
+        "slide_X8baEx": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/Extra_Fresh_hanging_car_air_fresheners.png",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h2",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": true,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_hJEKf3",
+        "slide_X8baEx"
+      ],
+      "name": "t:sections.slideshow.presets.name",
+      "settings": {
+        "layout": "full_bleed",
+        "slide_height": "medium",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "image_behavior": "none",
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
     "ss_video_banner_gQDez4": {
       "type": "ss-video-banner",
       "blocks": {
@@ -524,6 +580,7 @@
     }
   },
   "order": [
+    "slideshow_LCR8td",
     "ss_video_banner_gQDez4",
     "featured-collection-0",
     "featured_collection_VeyKmR",
