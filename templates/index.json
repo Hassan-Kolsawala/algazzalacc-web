@@ -83,13 +83,31 @@
             "text_alignment_mobile": "center",
             "color_scheme": ""
           }
+        },
+        "slide_q84Nbr": {
+          "type": "slide",
+          "settings": {
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
         }
       },
       "block_order": [
         "slide_mdnffy",
         "slide_i7QMJH",
         "slide_UqLfCB",
-        "slide_6UWLQU"
+        "slide_6UWLQU",
+        "slide_q84Nbr"
       ],
       "name": "t:sections.slideshow.presets.name",
       "settings": {
