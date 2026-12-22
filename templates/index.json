@@ -528,6 +528,7 @@
         "slide_mdnffy": {
           "type": "slide",
           "settings": {
+            "image": "shopify://shop_images/Digital_air_compressor_on_a_desert_road.webp",
             "image_overlay_opacity": 0,
             "heading": "",
             "heading_size": "h1",
@@ -545,14 +546,15 @@
         "slide_i7QMJH": {
           "type": "slide",
           "settings": {
+            "image": "shopify://shop_images/Extra_Fresh_hanging_car_air_fresheners.webp",
             "image_overlay_opacity": 0,
-            "heading": "Image slide",
+            "heading": "",
             "heading_size": "h1",
-            "subheading": "Tell your brand's story through images",
-            "button_label": "Button label",
+            "subheading": "",
+            "button_label": "",
             "link": "",
             "button_style_secondary": false,
-            "show_text_box": true,
+            "show_text_box": false,
             "box_align": "middle-center",
             "text_alignment": "center",
             "text_alignment_mobile": "center",
