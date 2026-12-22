@@ -622,8 +622,8 @@
       ],
       "name": "t:sections.slideshow.presets.name",
       "settings": {
-        "layout": "grid",
-        "slide_height": "medium",
+        "layout": "full_bleed",
+        "slide_height": "adapt_image",
         "slider_visual": "counter",
         "auto_rotate": false,
         "change_slides_speed": 5,
