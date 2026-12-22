@@ -87,6 +87,7 @@
         "slide_q84Nbr": {
           "type": "slide",
           "settings": {
+            "image": "shopify://shop_images/WhatsApp_Image_2026-12-22_at_11.29.58_AM.webp",
             "image_overlay_opacity": 0,
             "heading": "",
             "heading_size": "h1",
