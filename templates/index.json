@@ -15,7 +15,7 @@
         "slide_mdnffy": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/Digital_air_compressor_on_a_desert_road.webp",
+            "image": "shopify://shop_images/Air_Compressor_3840x889_a85c6020-8fe3-411f-8ed3-3d1fd290f7de.png",
             "image_overlay_opacity": 0,
             "heading": "",
             "heading_size": "h1",
@@ -33,7 +33,7 @@
         "slide_i7QMJH": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/Extra_Fresh_hanging_car_air_fresheners.webp",
+            "image": "shopify://shop_images/Air_Freshener_3840x889_0515ea40-f1aa-4b94-9cd2-91a45bcc3f72.png",
             "image_overlay_opacity": 0,
             "heading": "",
             "heading_size": "h1",
@@ -51,7 +51,7 @@
         "slide_UqLfCB": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/Vibrant_gear_knobs_bold_street_style.webp",
+            "image": "shopify://shop_images/CarPlay_3840x889_6d29cb7e-c7be-4e15-ba9b-bb10547d6f3c.png",
             "image_overlay_opacity": 0,
             "heading": "",
             "heading_size": "h1",
@@ -113,12 +113,12 @@
       "name": "t:sections.slideshow.presets.name",
       "settings": {
         "layout": "full_bleed",
-        "slide_height": "adapt_image",
+        "slide_height": "small",
         "slider_visual": "counter",
         "auto_rotate": true,
         "change_slides_speed": 5,
         "image_behavior": "none",
-        "show_text_below": true,
+        "show_text_below": false,
         "accessibility_info": "Slideshow about our brand"
       }
     },
