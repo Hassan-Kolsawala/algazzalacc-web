@@ -128,15 +128,17 @@
         "image_Um4KkN": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/air_compressor_thumbnail.webp",
+            "bubble_text": "Air Compressors",
+            "bubble_link": "shopify://collections/air-compressors"
           }
         },
         "image_z3tH7z": {
           "type": "Image",
           "settings": {
+            "bubble_img": "shopify://shop_images/air_fresheners_thumbnail.webp",
             "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_link": "shopify://collections/spray-air-freshener"
           }
         },
         "image_dNFRfg": {
@@ -198,8 +200,9 @@
         "image_yai3CJ": {
           "type": "Image",
           "settings": {
+            "bubble_img": "shopify://shop_images/air_compressor_thumbnail.webp",
             "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_link": "shopify://collections/air-compressors"
           }
         }
       },
