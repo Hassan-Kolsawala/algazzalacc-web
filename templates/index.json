@@ -264,8 +264,9 @@
         "image_KCwVVt": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/engine_start_stop_button_cover_thumbnail.webp",
+            "bubble_text": "Engine Start Button Covers",
+            "bubble_link": "shopify://collections/engine-start-button-covers"
           }
         },
         "image_8KmBWY": {
