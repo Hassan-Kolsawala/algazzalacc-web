@@ -144,8 +144,9 @@
         "image_dNFRfg": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/antenna_stick_thumbnail.webp",
+            "bubble_text": "Antenna Sticks",
+            "bubble_link": "shopify://collections/antenna-sticks"
           }
         },
         "image_wRqtYc": {
