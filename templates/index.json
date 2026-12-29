@@ -208,6 +208,7 @@
         "image_8BNEFH",
         "image_yai3CJ"
       ],
+      "disabled": true,
       "name": "SS - Circle Menu",
       "settings": {
         "slider_width": 100,
