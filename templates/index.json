@@ -125,6 +125,13 @@
     "ss_circle_menu_hQnbgq": {
       "type": "ss-circle-menu",
       "blocks": {
+        "image_Um4KkN": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
         "image_z3tH7z": {
           "type": "Image",
           "settings": {
@@ -197,6 +204,7 @@
         }
       },
       "block_order": [
+        "image_Um4KkN",
         "image_z3tH7z",
         "image_dNFRfg",
         "image_wRqtYc",
@@ -208,7 +216,6 @@
         "image_8BNEFH",
         "image_yai3CJ"
       ],
-      "disabled": true,
       "name": "SS - Circle Menu",
       "settings": {
         "slider_width": 100,
