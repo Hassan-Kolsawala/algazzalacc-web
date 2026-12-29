@@ -168,8 +168,9 @@
         "image_cYbKti": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/booster_cable_thumbnail.webp",
+            "bubble_text": "Booster Cables",
+            "bubble_link": "shopify://collections/booster-cables"
           }
         },
         "image_9LreT8": {
