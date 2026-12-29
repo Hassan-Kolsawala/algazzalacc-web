@@ -184,15 +184,17 @@
         "image_EUWwXE": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_body_cover_thumbnail.webp",
+            "bubble_text": "Car Body Covers",
+            "bubble_link": "shopify://collections/car-body-covers"
           }
         },
         "image_UWw9h6": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_cleaning_liquids_thumbnail.webp",
+            "bubble_text": "Car Cleaning Liquids",
+            "bubble_link": "shopify://collections/car-cleaning-liquids"
           }
         },
         "image_8BNEFH": {
