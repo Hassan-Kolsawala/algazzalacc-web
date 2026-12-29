@@ -308,7 +308,7 @@
         "icon_size_mobile": 74,
         "icon_space": 4,
         "icon_space_mobile": 4,
-        "icon_border_thickness": 2,
+        "icon_border_thickness": 3,
         "icon_square": false,
         "use_hover": true,
         "text_custom": false,
