@@ -318,7 +318,7 @@
         "text_height": 130,
         "text_mt": 8,
         "icon_border_color": "#121212",
-        "icon_border_gradient": "linear-gradient(320deg, rgba(28, 181, 224, 1) 12%, rgba(226, 224, 45, 1) 52%, rgba(14, 27, 77, 1) 92%)",
+        "icon_border_gradient": "linear-gradient(320deg, rgba(28, 181, 224, 1) 12%, rgba(14, 27, 77, 1) 92%)",
         "text_color": "#0E1B4D",
         "background_color": "#FFFFFF",
         "background_gradient": "",
