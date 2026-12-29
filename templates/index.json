@@ -213,6 +213,20 @@
             "bubble_link": "shopify://collections/car-floor-mats"
           }
         },
+        "image_YpnTkj": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_DFJMAr": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
         "image_i7a9DG": {
           "type": "Image",
           "settings": {
@@ -268,6 +282,8 @@
         "image_UWw9h6",
         "image_8BNEFH",
         "image_yai3CJ",
+        "image_YpnTkj",
+        "image_DFJMAr",
         "image_i7a9DG",
         "image_a6UphW",
         "image_NweHmj",
