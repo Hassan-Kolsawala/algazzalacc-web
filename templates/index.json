@@ -160,8 +160,9 @@
         "image_xQLi4L": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/body_support_cushions_thumbnail.webp",
+            "bubble_text": "Body Support Cushions",
+            "bubble_link": "shopify://collections/body-support-cushions"
           }
         },
         "image_cYbKti": {
