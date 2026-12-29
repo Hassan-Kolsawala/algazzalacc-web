@@ -137,7 +137,7 @@
           "type": "Image",
           "settings": {
             "bubble_img": "shopify://shop_images/air_fresheners_thumbnail.webp",
-            "bubble_text": "Collection",
+            "bubble_text": "Air Fresheners",
             "bubble_link": "shopify://collections/spray-air-freshener"
           }
         },
