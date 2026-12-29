@@ -216,43 +216,49 @@
         "image_YpnTkj": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/CarPlay_thumbnail.webp",
+            "bubble_text": "Car Play Devices",
+            "bubble_link": "shopify://collections/car-play-devices"
           }
         },
         "image_DFJMAr": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_seat_covers_thumbnail.webp",
+            "bubble_text": "Seat Covers",
+            "bubble_link": "shopify://collections/seat-covers-for-car"
           }
         },
         "image_i7a9DG": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_sunshades_thumbnail.webp",
+            "bubble_text": "Sun Shades",
+            "bubble_link": "shopify://collections/car-sunshades"
           }
         },
         "image_a6UphW": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_dashboard_decoratives_thumbnail_Edit_with_AI.webp",
+            "bubble_text": "Dashboard Decoratives",
+            "bubble_link": "shopify://collections/dashboard-decorative-dolls"
           }
         },
         "image_NweHmj": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_dashboard_fans_thumbnail.webp",
+            "bubble_text": "Dashboard Fans",
+            "bubble_link": "shopify://collections/dashboard-fans"
           }
         },
         "image_zCL7jh": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_decorative_stickers_edgeguards_thumbnail.webp",
+            "bubble_text": "Stickers & Edge Guards",
+            "bubble_link": "shopify://collections/decorative-stickers-and-edge-gaurds"
           }
         },
         "image_KCwVVt": {
