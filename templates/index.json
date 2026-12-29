@@ -152,8 +152,9 @@
         "image_wRqtYc": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_ashtray_thumbnail.webp",
+            "bubble_text": "Ash Trays",
+            "bubble_link": "shopify://collections/ash-trays"
           }
         },
         "image_xQLi4L": {
