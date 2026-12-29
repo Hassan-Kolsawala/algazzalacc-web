@@ -212,6 +212,48 @@
             "bubble_text": "Floor Mats",
             "bubble_link": "shopify://collections/car-floor-mats"
           }
+        },
+        "image_i7a9DG": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_a6UphW": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_NweHmj": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_zCL7jh": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_KCwVVt": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_8KmBWY": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
         }
       },
       "block_order": [
@@ -225,7 +267,13 @@
         "image_EUWwXE",
         "image_UWw9h6",
         "image_8BNEFH",
-        "image_yai3CJ"
+        "image_yai3CJ",
+        "image_i7a9DG",
+        "image_a6UphW",
+        "image_NweHmj",
+        "image_zCL7jh",
+        "image_KCwVVt",
+        "image_8KmBWY"
       ],
       "name": "SS - Circle Menu",
       "settings": {
