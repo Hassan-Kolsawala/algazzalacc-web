@@ -272,8 +272,9 @@
         "image_8KmBWY": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_exterior_lights_thumbnail.webp",
+            "bubble_text": "Exterior Lights for Bicycles and Cars",
+            "bubble_link": "shopify://collections/revolving-and-fog-lights"
           }
         }
       },
