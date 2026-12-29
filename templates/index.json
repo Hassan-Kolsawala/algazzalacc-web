@@ -176,8 +176,9 @@
         "image_9LreT8": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/Camping_and_Outdoor_Collection_Thumbnail.webp",
+            "bubble_text": "Camping & Outdoor",
+            "bubble_link": "shopify://collections/camping-and-outdoor-accessories"
           }
         },
         "image_EUWwXE": {
