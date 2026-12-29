@@ -200,8 +200,9 @@
         "image_8BNEFH": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_cleaning_items_thumbnail.webp",
+            "bubble_text": "Cleaning Tools and Accessories",
+            "bubble_link": "shopify://collections/car-cleaning-tools-and-accessories"
           }
         },
         "image_yai3CJ": {
