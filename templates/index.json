@@ -208,9 +208,9 @@
         "image_yai3CJ": {
           "type": "Image",
           "settings": {
-            "bubble_img": "shopify://shop_images/air_compressor_thumbnail.webp",
-            "bubble_text": "Collection",
-            "bubble_link": "shopify://collections/air-compressors"
+            "bubble_img": "shopify://shop_images/car_floor_mats_thumbnail.webp",
+            "bubble_text": "Floor Mats",
+            "bubble_link": "shopify://collections/car-floor-mats"
           }
         }
       },
