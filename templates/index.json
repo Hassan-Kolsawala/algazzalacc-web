@@ -300,8 +300,9 @@
         "image_CYhfyw": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_hanging_pendant_thumbnail.webp",
+            "bubble_text": "Hanging Pendants",
+            "bubble_link": "shopify://collections/hanging-pendants"
           }
         },
         "image_33FEEF": {
