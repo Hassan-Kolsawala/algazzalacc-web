@@ -420,8 +420,9 @@
         "image_fTDBrk": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_tire_valve_caps_thumbnail.webp",
+            "bubble_text": "Tire Valves Caps",
+            "bubble_link": "shopify://collections/tire-valves"
           }
         },
         "image_eexDPE": {
