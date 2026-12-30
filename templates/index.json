@@ -364,8 +364,9 @@
         "image_8z6TPF": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/Miscllaneous-tools-and-equipments-thumbnail-collection.webp",
+            "bubble_text": "Miscellanious Tools and Equipments",
+            "bubble_link": "shopify://collections/miscellanious-tools-and-equipments"
           }
         }
       },
