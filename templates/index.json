@@ -340,8 +340,9 @@
         "image_mEUGE9": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/Jump_Starter_collection_thumbnail.webp",
+            "bubble_text": "Jump Starters",
+            "bubble_link": "shopify://collections/jump-starters"
           }
         },
         "image_EKqdFn": {
