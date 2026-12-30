@@ -400,6 +400,35 @@
             "bubble_text": "Steering & Wheel Locks",
             "bubble_link": "shopify://collections/steering-locks"
           }
+        },
+        "image_4N39Db": {
+          "type": "Image",
+          "settings": {
+            "bubble_img": "shopify://shop_images/Steering-Cover-Vector-Thumbnail-Collection.webp",
+            "bubble_text": "Steering Covers",
+            "bubble_link": "shopify://collections/steering-covers"
+          }
+        },
+        "image_g4EkNU": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_fTDBrk": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_eexDPE": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
         }
       },
       "block_order": [
@@ -436,7 +465,11 @@
         "image_azzAqK",
         "image_KPKB7b",
         "image_7GTJCn",
-        "image_Ui3reC"
+        "image_Ui3reC",
+        "image_4N39Db",
+        "image_g4EkNU",
+        "image_fTDBrk",
+        "image_eexDPE"
       ],
       "name": "SS - Circle Menu",
       "settings": {
