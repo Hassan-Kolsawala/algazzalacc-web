@@ -356,8 +356,9 @@
         "image_e4m4BU": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_license_plate_frames_thumbnail.webp",
+            "bubble_text": "License Plates Frames",
+            "bubble_link": "shopify://collections/license-plates-frames"
           }
         },
         "image_8z6TPF": {
