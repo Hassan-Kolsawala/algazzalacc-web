@@ -412,8 +412,9 @@
         "image_g4EkNU": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_steering_knobs_thumbnail.webp",
+            "bubble_text": "Steering Knobs",
+            "bubble_link": "shopify://collections/steering-knobs"
           }
         },
         "image_fTDBrk": {
