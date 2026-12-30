@@ -292,8 +292,9 @@
         "image_pQxXpa": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_gearknobs_thumbnail.webp",
+            "bubble_text": "Gear Knobs",
+            "bubble_link": "shopify://collections/gear-knobs-and-gear-covers"
           }
         },
         "image_CYhfyw": {
