@@ -448,6 +448,14 @@
             "bubble_text": "Trash Cans and Bins",
             "bubble_link": "shopify://collections/trash-cans-and-bins"
           }
+        },
+        "image_VVxTCh": {
+          "type": "Image",
+          "settings": {
+            "bubble_img": "shopify://shop_images/car_vaccum_cleaners_thumbnail.webp",
+            "bubble_text": "Vacuum Cleaners",
+            "bubble_link": "shopify://collections/vacuum-cleaners"
+          }
         }
       },
       "block_order": [
@@ -490,7 +498,8 @@
         "image_fTDBrk",
         "image_eexDPE",
         "image_MRWJCx",
-        "image_DtwPPr"
+        "image_DtwPPr",
+        "image_VVxTCh"
       ],
       "name": "SS - Circle Menu",
       "settings": {
