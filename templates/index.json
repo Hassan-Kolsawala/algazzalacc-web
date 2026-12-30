@@ -112,7 +112,7 @@
       ],
       "custom_css": [
         ".slideshow__controls {display: none !important;}",
-        "@media screen and (max-width: 749px) {.slideshow__slide, .slideshow .banner {min-height: 150px; /* Adjust this to change the total area height */ } .slideshow .banner__media {height: 100%; }}"
+        "@media screen and (max-width: 749px) {.slideshow__slide, .slideshow .banner {min-height: 175px; /* Adjust this to change the total area height */ } .slideshow .banner__media {height: 100%; }}"
       ],
       "name": "t:sections.slideshow.presets.name",
       "settings": {
