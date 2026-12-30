@@ -432,6 +432,21 @@
             "bubble_text": "Tissue Covers",
             "bubble_link": "shopify://collections/tissue-covers"
           }
+        },
+        "image_MRWJCx": {
+          "type": "Image",
+          "settings": {
+            "bubble_img": "shopify://shop_images/car_towing_belts_thumbnail.webp",
+            "bubble_text": "Towing Belts and Equipment",
+            "bubble_link": "shopify://collections/towing-belts-and-equipment"
+          }
+        },
+        "image_DtwPPr": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
         }
       },
       "block_order": [
@@ -472,7 +487,9 @@
         "image_4N39Db",
         "image_g4EkNU",
         "image_fTDBrk",
-        "image_eexDPE"
+        "image_eexDPE",
+        "image_MRWJCx",
+        "image_DtwPPr"
       ],
       "name": "SS - Circle Menu",
       "settings": {
