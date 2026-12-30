@@ -324,8 +324,9 @@
         "image_HEbAja": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_interior_mirror_thumbnail.webp",
+            "bubble_text": "Interior Mirrors",
+            "bubble_link": "shopify://collections/interior-mirrors"
           }
         }
       },
