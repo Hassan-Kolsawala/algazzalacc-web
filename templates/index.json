@@ -428,8 +428,9 @@
         "image_eexDPE": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/Tissue-Cover-Thumbnail.webp",
+            "bubble_text": "Tissue Covers",
+            "bubble_link": "shopify://collections/tissue-covers"
           }
         }
       },
