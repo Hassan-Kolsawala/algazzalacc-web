@@ -328,6 +328,42 @@
             "bubble_text": "Interior Mirrors",
             "bubble_link": "shopify://collections/interior-mirrors"
           }
+        },
+        "image_83p9Le": {
+          "type": "Image",
+          "settings": {
+            "bubble_img": "shopify://shop_images/car_jacks_thumbnail.webp",
+            "bubble_text": "Jacks",
+            "bubble_link": "shopify://collections/jacks"
+          }
+        },
+        "image_mEUGE9": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_EKqdFn": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_e4m4BU": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_8z6TPF": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
         }
       },
       "block_order": [
@@ -355,7 +391,12 @@
         "image_CYhfyw",
         "image_33FEEF",
         "image_gETWdq",
-        "image_HEbAja"
+        "image_HEbAja",
+        "image_83p9Le",
+        "image_mEUGE9",
+        "image_EKqdFn",
+        "image_e4m4BU",
+        "image_8z6TPF"
       ],
       "name": "SS - Circle Menu",
       "settings": {
