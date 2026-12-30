@@ -456,6 +456,14 @@
             "bubble_text": "Vacuum Cleaners",
             "bubble_link": "shopify://collections/vacuum-cleaners"
           }
+        },
+        "image_r3N39w": {
+          "type": "Image",
+          "settings": {
+            "bubble_img": "shopify://shop_images/car_wheel_cover_thumbnail.webp",
+            "bubble_text": "Wheel Covers",
+            "bubble_link": "shopify://collections/wheel-covers"
+          }
         }
       },
       "block_order": [
@@ -499,7 +507,8 @@
         "image_eexDPE",
         "image_MRWJCx",
         "image_DtwPPr",
-        "image_VVxTCh"
+        "image_VVxTCh",
+        "image_r3N39w"
       ],
       "name": "SS - Circle Menu",
       "settings": {
