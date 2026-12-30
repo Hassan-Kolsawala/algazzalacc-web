@@ -308,15 +308,17 @@
         "image_33FEEF": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_drinkholders_organisers_thumbnail.webp",
+            "bubble_text": "Holders and Organizers",
+            "bubble_link": "shopify://collections/holders-and-organizers"
           }
         },
         "image_gETWdq": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_interior_rooflights_thumbnail.webp",
+            "bubble_text": "Interior Lights",
+            "bubble_link": "shopify://collections/interior-lights"
           }
         },
         "image_HEbAja": {
