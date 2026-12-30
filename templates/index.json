@@ -396,8 +396,9 @@
         "image_Ui3reC": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/Steering-and-Wheel-locks-thumbnail-collection.webp",
+            "bubble_text": "Steering & Wheel Locks",
+            "bubble_link": "shopify://collections/steering-locks"
           }
         }
       },
