@@ -348,8 +348,9 @@
         "image_EKqdFn": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/car_keychain_thumbnail.webp",
+            "bubble_text": "Keychains",
+            "bubble_link": "shopify://collections/keychains"
           }
         },
         "image_e4m4BU": {
