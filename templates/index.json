@@ -464,6 +464,14 @@
             "bubble_text": "Wheel Covers",
             "bubble_link": "shopify://collections/wheel-covers"
           }
+        },
+        "image_gtFMJi": {
+          "type": "Image",
+          "settings": {
+            "bubble_img": "shopify://shop_images/car_wipers_thumbnail.webp",
+            "bubble_text": "Wipers",
+            "bubble_link": "shopify://collections/wipers"
+          }
         }
       },
       "block_order": [
@@ -508,7 +516,8 @@
         "image_MRWJCx",
         "image_DtwPPr",
         "image_VVxTCh",
-        "image_r3N39w"
+        "image_r3N39w",
+        "image_gtFMJi"
       ],
       "name": "SS - Circle Menu",
       "settings": {
