@@ -284,6 +284,7 @@
         "image_Txqc7C": {
           "type": "Image",
           "settings": {
+            "bubble_img": "shopify://shop_images/gkc-270-mtat-car-gear-shift-knob-handbrake-lever-cover-pad-grey-4.webp",
             "bubble_text": "Gear Covers",
             "bubble_link": "shopify://collections/gear-covers"
           }
