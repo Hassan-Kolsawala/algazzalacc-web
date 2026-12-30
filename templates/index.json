@@ -280,6 +280,48 @@
             "bubble_text": "Exterior Lights for Bicycles and Cars",
             "bubble_link": "shopify://collections/revolving-and-fog-lights"
           }
+        },
+        "image_Txqc7C": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Gear Covers",
+            "bubble_link": "shopify://collections/gear-covers"
+          }
+        },
+        "image_pQxXpa": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_CYhfyw": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_33FEEF": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_gETWdq": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_HEbAja": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
         }
       },
       "block_order": [
@@ -301,7 +343,13 @@
         "image_NweHmj",
         "image_zCL7jh",
         "image_KCwVVt",
-        "image_8KmBWY"
+        "image_8KmBWY",
+        "image_Txqc7C",
+        "image_pQxXpa",
+        "image_CYhfyw",
+        "image_33FEEF",
+        "image_gETWdq",
+        "image_HEbAja"
       ],
       "name": "SS - Circle Menu",
       "settings": {
