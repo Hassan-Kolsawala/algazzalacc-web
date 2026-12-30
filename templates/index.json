@@ -444,8 +444,9 @@
         "image_DtwPPr": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/TrashCans_and_Bins_Collection_Thumbnail.webp",
+            "bubble_text": "Trash Cans and Bins",
+            "bubble_link": "shopify://collections/trash-cans-and-bins"
           }
         }
       },
