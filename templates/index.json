@@ -380,8 +380,9 @@
         "image_KPKB7b": {
           "type": "Image",
           "settings": {
-            "bubble_text": "Collection",
-            "bubble_link": ""
+            "bubble_img": "shopify://shop_images/Safety-Clips-Collection-Thumbnail.webp",
+            "bubble_text": "Safety Belts and Clips",
+            "bubble_link": "shopify://collections/safety-belts-and-clips"
           }
         },
         "image_7GTJCn": {
