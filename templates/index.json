@@ -368,6 +368,35 @@
             "bubble_text": "Miscellanious Tools and Equipments",
             "bubble_link": "shopify://collections/miscellanious-tools-and-equipments"
           }
+        },
+        "image_azzAqK": {
+          "type": "Image",
+          "settings": {
+            "bubble_img": "shopify://shop_images/Telephone_Holders_Thumbnail_Collection.webp",
+            "bubble_text": "Mobile Holders and Stands",
+            "bubble_link": "shopify://collections/mobile-holders-and-stands"
+          }
+        },
+        "image_KPKB7b": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_7GTJCn": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
+        },
+        "image_Ui3reC": {
+          "type": "Image",
+          "settings": {
+            "bubble_text": "Collection",
+            "bubble_link": ""
+          }
         }
       },
       "block_order": [
@@ -400,7 +429,11 @@
         "image_mEUGE9",
         "image_EKqdFn",
         "image_e4m4BU",
-        "image_8z6TPF"
+        "image_8z6TPF",
+        "image_azzAqK",
+        "image_KPKB7b",
+        "image_7GTJCn",
+        "image_Ui3reC"
       ],
       "name": "SS - Circle Menu",
       "settings": {
