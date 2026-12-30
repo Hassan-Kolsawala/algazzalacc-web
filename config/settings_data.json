@@ -13,9 +13,9 @@
     "logo_width": 140,
     "favicon": "shopify://shop_images/AutoX-WHITE-TEXT-BLUE-BG-LOGO-CIRCULAR-FAVICON.png",
     "type_header_font": "crimson_pro_n6",
-    "heading_scale": 125,
+    "heading_scale": 100,
     "type_body_font": "mona_sans_n4",
-    "body_scale": 110,
+    "body_scale": 100,
     "page_width": 1600,
     "spacing_sections": 0,
     "spacing_grid_horizontal": 28,
@@ -151,13 +151,6 @@
       }
     },
     "content_for_index": [],
-    "blocks": {
-      "1303429925763697123": {
-        "type": "shopify://apps/napps/blocks/webbanner/a5af0bc2-c9ec-4701-9d40-46a850ee18d4",
-        "disabled": false,
-        "settings": {}
-      }
-    },
     "color_schemes": {
       "scheme-1": {
         "settings": {
