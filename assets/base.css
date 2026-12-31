@@ -3704,7 +3704,7 @@ svg.spinner,
 }
 /* add-on-code chatgpt - Compact product cards on tablet and desktop */
 
-/* Make entire slideshow banners clickable */
+/* add-on-code chatgpt - Make entire slideshow banners clickable */
 .slideshow__slide {
   position: relative;
   isolation: isolate;
@@ -3731,3 +3731,105 @@ slideshow-component .slideshow.banner::before,
 slideshow-component .slideshow.banner::after {
   pointer-events: none !important;
 }
+/* add-on-code chatgpt - Make entire slideshow banners clickable */
+
+
+
+
+/* add-on-code chatgpt - Hero slideshow overlay navigation */
+slideshow-component:has(> .slideshow.banner) {
+  position: relative;
+  isolation: isolate;
+}
+
+/* Position navigation over banner */
+slideshow-component > .slideshow__controls {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  background: transparent !important;
+  border: none !important;
+  pointer-events: none !important;
+  z-index: 5;
+  margin: 0 !important;
+}
+
+/* Style navigation arrows */
+.slideshow__controls .slider-button--prev,
+.slideshow__controls .slider-button--next {
+  position: absolute !important;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 46px;
+  height: 46px;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+  color: #ffffff !important;
+  cursor: pointer;
+  pointer-events: auto !important;
+  transition: background 0.2s ease;
+}
+
+/* Arrow positions */
+.slideshow__controls .slider-button--prev {
+  left: 20px;
+}
+
+.slideshow__controls .slider-button--next {
+  right: 20px;
+}
+
+/* Arrow icon size */
+.slideshow__controls .slider-button .icon {
+  width: 14px;
+  height: 14px;
+}
+
+/* Hover effect */
+.slideshow__controls .slider-button--prev:hover,
+.slideshow__controls .slider-button--next:hover {
+  background: rgba(0, 0, 0, 0.75);
+}
+
+/* Hide slide counter */
+.slideshow__controls .slider-counter {
+  display: none !important;
+}
+
+/* Retain autoplay pause/play control */
+.slideshow__controls .slideshow__autoplay {
+  position: absolute;
+  bottom: 10px;
+  right: 20px;
+  pointer-events: auto;
+  background: rgba(0, 0, 0, 0.4);
+  color: #ffffff;
+  border: none;
+  border-radius: 50%;
+}
+
+/* Mobile responsive arrows */
+@media screen and (max-width: 749px) {
+  .slideshow__controls .slider-button--prev,
+  .slideshow__controls .slider-button--next {
+    width: 36px;
+    height: 36px;
+  }
+
+  .slideshow__controls .slider-button--prev {
+    left: 8px;
+  }
+
+  .slideshow__controls .slider-button--next {
+    right: 8px;
+  }
+}
+/* add-on-code chatgpt - Hero slideshow overlay navigation */
