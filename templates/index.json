@@ -12,24 +12,6 @@
     "slideshow_gnCJex": {
       "type": "slideshow",
       "blocks": {
-        "slide_mdnffy": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify://shop_images/AutoX_Digital_Air_Compressor_3840x889_Unbranded_Car.webp",
-            "image_overlay_opacity": 0,
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "",
-            "link": "shopify://collections/body-support-cushions",
-            "button_style_secondary": false,
-            "show_text_box": false,
-            "box_align": "middle-center",
-            "text_alignment": "center",
-            "text_alignment_mobile": "center",
-            "color_scheme": "scheme-1"
-          }
-        },
         "slide_i7QMJH": {
           "type": "slide",
           "settings": {
@@ -101,14 +83,32 @@
             "text_alignment_mobile": "center",
             "color_scheme": "scheme-1"
           }
+        },
+        "slide_mdnffy": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify://shop_images/AutoX_Digital_Air_Compressor_3840x889_Unbranded_Car.webp",
+            "image_overlay_opacity": 0,
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "shopify://collections/body-support-cushions",
+            "button_style_secondary": false,
+            "show_text_box": false,
+            "box_align": "middle-center",
+            "text_alignment": "center",
+            "text_alignment_mobile": "center",
+            "color_scheme": "scheme-1"
+          }
         }
       },
       "block_order": [
-        "slide_mdnffy",
         "slide_i7QMJH",
         "slide_UqLfCB",
         "slide_6UWLQU",
-        "slide_q84Nbr"
+        "slide_q84Nbr",
+        "slide_mdnffy"
       ],
       "custom_css": [
         ".slideshow__controls {display: none !important;}",
