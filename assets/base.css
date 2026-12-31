@@ -3832,4 +3832,8 @@ slideshow-component > .slideshow__controls {
     right: 8px;
   }
 }
+/* Hide slideshow pause/play button */
+slideshow-component .slideshow__autoplay {
+  display: none !important;
+}
 /* add-on-code chatgpt - Hero slideshow overlay navigation adding two left and right arrow icons */
