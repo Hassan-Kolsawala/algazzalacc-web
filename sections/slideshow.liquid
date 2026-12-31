@@ -120,6 +120,13 @@
         aria-label="{{ forloop.index }} {{ 'general.slider.of' | t }} {{ forloop.length }}"
         tabindex="-1"
       >
+        {% if block.settings.link != blank %}
+        <a
+         href="{{ block.settings.link }}"
+         class="slideshow-full-link"
+         aria-label="{{ block.settings.image.alt | default: block.settings.heading | strip_html | default: 'Explore collection' | escape }}"
+         ></a>
+{% endif %}
         <div class="slideshow__media banner__media media{% if block.settings.image == blank %} placeholder{% endif %}{% if section.settings.image_behavior != 'none' %} animate--{{ section.settings.image_behavior }}{% endif %}">
           {%- if block.settings.image -%}
             {%- liquid
