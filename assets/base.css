@@ -3736,7 +3736,7 @@ slideshow-component .slideshow.banner::after {
 
 
 
-/* add-on-code chatgpt - Hero slideshow overlay navigation */
+/* add-on-code chatgpt - Hero slideshow overlay navigation adding two left and right arrow icons */
 slideshow-component:has(> .slideshow.banner) {
   position: relative;
   isolation: isolate;
@@ -3832,4 +3832,4 @@ slideshow-component > .slideshow__controls {
     right: 8px;
   }
 }
-/* add-on-code chatgpt - Hero slideshow overlay navigation */
+/* add-on-code chatgpt - Hero slideshow overlay navigation adding two left and right arrow icons */
