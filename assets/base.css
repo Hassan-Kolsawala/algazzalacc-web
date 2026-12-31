@@ -3660,4 +3660,46 @@ svg.spinner,
 /* add-on-code chatgpt - fix for image hover on product card bleeds out of the card border. Preserve vertical lift with space above cards */
 
 
+/* Compact product cards on tablet and desktop */
 
+@media screen and (min-width: 750px) {
+  .collection .product-grid > .grid__item {
+    --card-columns: 4;
+
+    width: calc(
+      (100% - (var(--card-columns) - 1) *
+      var(--grid-desktop-horizontal-spacing)) /
+      var(--card-columns)
+    ) !important;
+
+    max-width: calc(
+      (100% - (var(--card-columns) - 1) *
+      var(--grid-desktop-horizontal-spacing)) /
+      var(--card-columns)
+    ) !important;
+
+    min-width: 0 !important;
+    flex: 0 0 auto !important;
+  }
+}
+
+/* Small desktop */
+@media screen and (min-width: 990px) {
+  .collection .product-grid > .grid__item {
+    --card-columns: 5;
+  }
+}
+
+/* Standard desktop */
+@media screen and (min-width: 1200px) {
+  .collection .product-grid > .grid__item {
+    --card-columns: 6;
+  }
+}
+
+/* Large desktop */
+@media screen and (min-width: 1600px) {
+  .collection .product-grid > .grid__item {
+    --card-columns: 8;
+  }
+}
