@@ -3725,3 +3725,9 @@ svg.spinner,
   outline: 2px solid white;
   outline-offset: -4px;
 }
+
+/* Fix first slideshow banner not being clickable */
+slideshow-component .slideshow.banner::before,
+slideshow-component .slideshow.banner::after {
+  pointer-events: none !important;
+}
