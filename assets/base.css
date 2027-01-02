@@ -3914,11 +3914,41 @@ slideshow-component .slideshow__autoplay {
 }
 /* add-on-code chatgpt - Compact product card quick-add icons */
 
-/* Responsive multimedia collage - Desktop & Tablet */
+/* Wide landscape collage - Desktop & Tablet */
 @media screen and (min-width: 750px) {
   .collage {
     width: 100%;
-    max-width: min(100%, calc(115vh - 160px));
+    max-width: 100%;
+    height: min(70vh, 650px);
+    grid-auto-rows: minmax(0, 1fr);
     margin-inline: auto;
+  }
+
+  .collage__item {
+    min-height: 0;
+  }
+
+  .collage .collage-card,
+  .collage .card-wrapper,
+  .collage .card {
+    height: 100%;
+    min-height: 0;
+  }
+
+  .collage .card__inner {
+    flex: 1 1 0;
+    min-height: 0;
+  }
+
+  .collage .ratio::before {
+    padding-bottom: 0 !important;
+  }
+
+  .collage .card > .card__content {
+    flex: 0 0 auto;
+  }
+
+  .collage .media img {
+    object-fit: contain !important;
   }
 }
