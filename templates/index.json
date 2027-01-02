@@ -981,6 +981,44 @@
         "padding_bottom": 36
       }
     },
+    "collage_bxc7ir": {
+      "type": "collage",
+      "blocks": {
+        "image_qkbeRU": {
+          "type": "image",
+          "settings": {}
+        },
+        "product_GTJgmR": {
+          "type": "product",
+          "settings": {
+            "product": "",
+            "second_image": false
+          }
+        },
+        "collection_fqKU47": {
+          "type": "collection",
+          "settings": {
+            "collection": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_qkbeRU",
+        "product_GTJgmR",
+        "collection_fqKU47"
+      ],
+      "name": "t:sections.collage.presets.name",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "desktop_layout": "left",
+        "mobile_layout": "column",
+        "card_styles": "product-card-wrapper",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "collection_list_LQHbNP": {
       "type": "collection-list",
       "blocks": {
@@ -1067,44 +1105,6 @@
         "show_view_all": false,
         "columns_mobile": "2",
         "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
-    "collage_bxc7ir": {
-      "type": "collage",
-      "blocks": {
-        "image_qkbeRU": {
-          "type": "image",
-          "settings": {}
-        },
-        "product_GTJgmR": {
-          "type": "product",
-          "settings": {
-            "product": "",
-            "second_image": false
-          }
-        },
-        "collection_fqKU47": {
-          "type": "collection",
-          "settings": {
-            "collection": ""
-          }
-        }
-      },
-      "block_order": [
-        "image_qkbeRU",
-        "product_GTJgmR",
-        "collection_fqKU47"
-      ],
-      "name": "t:sections.collage.presets.name",
-      "settings": {
-        "heading": "Multimedia collage",
-        "heading_size": "h1",
-        "desktop_layout": "left",
-        "mobile_layout": "column",
-        "card_styles": "product-card-wrapper",
-        "color_scheme": "",
         "padding_top": 36,
         "padding_bottom": 36
       }
