@@ -3886,4 +3886,30 @@ slideshow-component .slideshow__autoplay {
 .card-wrapper .quick-add .quick-add__submit .icon-wrap {
   display: none !important;
 }
+
+/* Quick-add icon hover animation */
+
+.card-wrapper .quick-add .quick-add__submit {
+  transition: background-color 0.25s ease,
+              color 0.25s ease !important;
+}
+
+/* Invert button background on hover */
+
+.card-wrapper .quick-add .quick-add__submit:not(:disabled):not(.loading):not(:has(.sold-out-message:not(.hidden))):hover {
+  background-color: #141C49 !important;
+  color: #ffffff !important;
+}
+
+/* White Choose Options icon on hover */
+
+.card-wrapper .quick-add modal-opener .quick-add__submit:not(:disabled):not(.loading):hover {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6h9m4 0h3M4 12h3m4 0h9M4 18h11m4 0h1'/%3E%3Ccircle cx='15' cy='6' r='2'/%3E%3Ccircle cx='9' cy='12' r='2'/%3E%3Ccircle cx='17' cy='18' r='2'/%3E%3C/svg%3E") !important;
+}
+
+/* White Add to Cart icon on hover */
+
+.card-wrapper .quick-add product-form .quick-add__submit:not(:disabled):not(.loading):not(:has(.sold-out-message:not(.hidden))):hover {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 3h3l3 12h11l3-9H6'/%3E%3Ccircle cx='9' cy='20' r='1.5'/%3E%3Ccircle cx='18' cy='20' r='1.5'/%3E%3C/svg%3E") !important;
+}
 /* add-on-code chatgpt - Compact product card quick-add icons */
