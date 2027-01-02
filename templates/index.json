@@ -671,6 +671,46 @@
         "padding_bottom": 60
       }
     },
+    "collage_bxc7ir": {
+      "type": "collage",
+      "blocks": {
+        "image_qkbeRU": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Auto_X_Smart_Aroma_Diffuser.webp"
+          }
+        },
+        "product_GTJgmR": {
+          "type": "product",
+          "settings": {
+            "product": "af-sfd-smart-aroma-diffuser-air-freshener-with-star-light-rechargeable-wireless",
+            "second_image": false
+          }
+        },
+        "collection_fqKU47": {
+          "type": "collection",
+          "settings": {
+            "collection": "spray-air-freshener"
+          }
+        }
+      },
+      "block_order": [
+        "image_qkbeRU",
+        "product_GTJgmR",
+        "collection_fqKU47"
+      ],
+      "name": "t:sections.collage.presets.name",
+      "settings": {
+        "heading": "",
+        "heading_size": "h1",
+        "desktop_layout": "left",
+        "mobile_layout": "column",
+        "card_styles": "product-card-wrapper",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "featured_collection_VeyKmR": {
       "type": "featured-collection",
       "custom_css": [],
@@ -981,46 +1021,6 @@
         "padding_bottom": 36
       }
     },
-    "collage_bxc7ir": {
-      "type": "collage",
-      "blocks": {
-        "image_qkbeRU": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Auto_X_Smart_Aroma_Diffuser.webp"
-          }
-        },
-        "product_GTJgmR": {
-          "type": "product",
-          "settings": {
-            "product": "af-sfd-smart-aroma-diffuser-air-freshener-with-star-light-rechargeable-wireless",
-            "second_image": false
-          }
-        },
-        "collection_fqKU47": {
-          "type": "collection",
-          "settings": {
-            "collection": "spray-air-freshener"
-          }
-        }
-      },
-      "block_order": [
-        "image_qkbeRU",
-        "product_GTJgmR",
-        "collection_fqKU47"
-      ],
-      "name": "t:sections.collage.presets.name",
-      "settings": {
-        "heading": "",
-        "heading_size": "h1",
-        "desktop_layout": "left",
-        "mobile_layout": "column",
-        "card_styles": "product-card-wrapper",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
-    },
     "collection_list_LQHbNP": {
       "type": "collection-list",
       "blocks": {
@@ -1117,11 +1117,11 @@
     "ss_circle_menu_hQnbgq",
     "ss_video_banner_gQDez4",
     "featured-collection-0",
+    "collage_bxc7ir",
     "featured_collection_VeyKmR",
     "featured_collection_UFH8JQ",
     "collection_list_G7kdxk",
     "collection_list_NpJ79N",
-    "collage_bxc7ir",
     "collection_list_LQHbNP"
   ]
 }
