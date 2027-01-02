@@ -741,6 +741,46 @@
         "padding_bottom": 36
       }
     },
+    "collage_FaJbwW": {
+      "type": "collage",
+      "blocks": {
+        "image_HRPLjD": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Adventure-ready_5L_utility_can.webp"
+          }
+        },
+        "product_3DWFzX": {
+          "type": "product",
+          "settings": {
+            "product": "heavy-duty-5l-plastic-fuel-utility-can-spout",
+            "second_image": false
+          }
+        },
+        "collection_Dd8DDK": {
+          "type": "collection",
+          "settings": {
+            "collection": "camping-and-outdoor-accessories"
+          }
+        }
+      },
+      "block_order": [
+        "image_HRPLjD",
+        "product_3DWFzX",
+        "collection_Dd8DDK"
+      ],
+      "name": "t:sections.collage.presets.name",
+      "settings": {
+        "heading": "Multimedia collage",
+        "heading_size": "h1",
+        "desktop_layout": "left",
+        "mobile_layout": "column",
+        "card_styles": "product-card-wrapper",
+        "color_scheme": "",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "featured_collection_UFH8JQ": {
       "type": "featured-collection",
       "custom_css": [],
@@ -1110,46 +1150,6 @@
         "padding_top": 36,
         "padding_bottom": 36
       }
-    },
-    "collage_FaJbwW": {
-      "type": "collage",
-      "blocks": {
-        "image_HRPLjD": {
-          "type": "image",
-          "settings": {
-            "image": "shopify://shop_images/Adventure-ready_5L_utility_can.webp"
-          }
-        },
-        "product_3DWFzX": {
-          "type": "product",
-          "settings": {
-            "product": "heavy-duty-5l-plastic-fuel-utility-can-spout",
-            "second_image": false
-          }
-        },
-        "collection_Dd8DDK": {
-          "type": "collection",
-          "settings": {
-            "collection": "camping-and-outdoor-accessories"
-          }
-        }
-      },
-      "block_order": [
-        "image_HRPLjD",
-        "product_3DWFzX",
-        "collection_Dd8DDK"
-      ],
-      "name": "t:sections.collage.presets.name",
-      "settings": {
-        "heading": "Multimedia collage",
-        "heading_size": "h1",
-        "desktop_layout": "left",
-        "mobile_layout": "column",
-        "card_styles": "product-card-wrapper",
-        "color_scheme": "",
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
     }
   },
   "order": [
@@ -1159,10 +1159,10 @@
     "featured-collection-0",
     "collage_bxc7ir",
     "featured_collection_VeyKmR",
+    "collage_FaJbwW",
     "featured_collection_UFH8JQ",
     "collection_list_G7kdxk",
     "collection_list_NpJ79N",
-    "collection_list_LQHbNP",
-    "collage_FaJbwW"
+    "collection_list_LQHbNP"
   ]
 }
