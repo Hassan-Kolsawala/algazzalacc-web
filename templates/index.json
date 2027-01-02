@@ -986,7 +986,9 @@
       "blocks": {
         "image_qkbeRU": {
           "type": "image",
-          "settings": {}
+          "settings": {
+            "image": "shopify://shop_images/Auto_X_Smart_Aroma_Diffuser.webp"
+          }
         },
         "product_GTJgmR": {
           "type": "product",
